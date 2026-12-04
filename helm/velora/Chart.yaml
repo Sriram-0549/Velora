@@ -1,0 +1,6 @@
+apiVersion: v2
+name: velora
+description: Helm chart for Velora ecommerce application
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

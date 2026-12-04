@@ -1,0 +1,26 @@
+frontend:
+  replicaCount: 1
+  image:
+    repository: ghcr.io/sriram-0549/velora/velora-frontend
+    tag: main
+  containerPort: 3000
+  servicePort: 80
+  env: []
+
+backend:
+  replicaCount: 1
+  image:
+    repository: ghcr.io/sriram-0549/velora/velora-backend
+    tag: main
+  containerPort: 3000
+  servicePort: 3000
+  env: []
+
+postgres:
+  image: postgres:16
+  database: velora
+  username: velora
+  secretName: velora-db-secret
+  storage: 1Gi
+  servicePort: 5432
+
